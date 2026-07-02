@@ -84,6 +84,10 @@ int main() {
 			cout << "Bot: Thank you, " + name + ", now I know it." << endl;
 		}
 	}
+	delete[] user_questions;
+	delete[] bot_answers;
+	user_questions = nullptr;
+	bot_answers = nullptr;
 }
 string upper_text(string name) {
 	name[0] = toupper(name[0]);
