@@ -124,6 +124,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="ChatBot.cpp" />
+    <ClCompile Include="text_functions.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="text_functions.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

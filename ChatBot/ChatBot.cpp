@@ -1,8 +1,7 @@
 ﻿#include <iostream>
 #include <string>
+#include "text_functions.h"
 using namespace std;
-string lower_text(string text);
-string upper_text(string name);
 int main() {
 	string* user_questions = new string[100];
 	string* bot_answers = new string[100];
@@ -58,7 +57,7 @@ int main() {
 	int n = 17;
 
 	while (true) {
-		bool info = false;
+		bool info=false;
 		cout << "User: ";
 		getline(cin, user_text);
 		user_text = lower_text(user_text);
@@ -88,17 +87,4 @@ int main() {
 	delete[] bot_answers;
 	user_questions = nullptr;
 	bot_answers = nullptr;
-}
-string upper_text(string name) {
-	name[0] = toupper(name[0]);
-	for (int i = 1; i < name.length(); i++) {
-		name[i] = tolower(name[i]);
-	}
-	return name;
-}
-string lower_text(string text) {
-	for (int i = 0; i < text.length(); i++) {
-		text[i] = tolower(text[i]);
-	}
-	return text;
 }
